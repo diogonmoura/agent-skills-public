@@ -23,10 +23,10 @@ Design, diagnosis, delivery and cost are distinct modes. A rendered manifest is 
 
 ## Responsibilities
 
-| Skill | Type | Owns | Stops at | Not for |
+| Skill | Type | Owns | Returns | Not for |
 | --- | --- | --- | --- | --- |
-| [infra-jvm-optimization](skills/infra-jvm-optimization/SKILL.md) | activity | Runtime and infrastructure budget, bottleneck experiment, heap and pool strategy, startup and shutdown, scheduling and autoscaling alignment | A measured improvement or an explicitly unverified configuration proposal | Non-JVM runtimes, cluster provisioning or capacity purchase |
-| [kubernetes-resource-engineering](skills/kubernetes-resource-engineering/SKILL.md) | activity | Workload resources, Helm and Kustomize structure, security defaults, probes, storage, networking, ownership and rendered validation | Rendered variants with checks and named exemptions | Cluster provisioning, upgrades or live incident diagnosis |
+| [infra-jvm-optimization](skills/infra-jvm-optimization/SKILL.md) | method | Runtime and infrastructure budget, bottleneck experiment, heap and pool strategy, startup and shutdown, scheduling and autoscaling alignment | A measured improvement or an explicitly unverified configuration proposal | Non-JVM runtimes, cluster provisioning or capacity purchase |
+| [kubernetes-resource-engineering](skills/kubernetes-resource-engineering/SKILL.md) | method | Workload resources, Helm and Kustomize structure, security defaults, probes, storage, networking, ownership and rendered validation | Rendered variants with checks and named exemptions | Cluster provisioning, upgrades or live incident diagnosis |
 | [kubernetes-troubleshooting](skills/kubernetes-troubleshooting/SKILL.md) | method | Evidence gathering from observed state, discrimination among failure modes, next action and handover | A supported diagnosis within granted access | Manifest redesign, application repair outside scope or provisioning |
 | [infra-delivery](skills/infra-delivery/SKILL.md) | method | Infrastructure-as-code choice, repository and promotion structure, policy and rendered-state validation, reconciliation, drift, pruning and recovery | A delivered desired-state revision with observed state and recovery evidence | Application configuration semantics, pipeline stages or release authorization |
 | [aws-platform](skills/aws-platform/SKILL.md) | method | AWS identity and account boundaries, network, compute and data selection, messaging, observability, cost, continuity and edge security decisions | A workload design or review with dated service evidence | Reproducing the service catalogue, current prices or universal defaults |
@@ -58,7 +58,7 @@ Design, diagnosis, delivery and cost are distinct modes. A rendered manifest is 
 
 ## Boundaries
 
-- **Generic operations.** Release authorization, incident command, postmortems, operations reviews, capacity tradeoffs, observability design and security maintenance belong to `sdlc` security methods (`design-security`, `run-security-maintenance`). These methods provide platform evidence to those owners.
+- **Generic operations.** Release authorization, incident command, postmortems, operations reviews, capacity tradeoffs, observability design and security maintenance belong to `sdlc` security methods (`software-security`, `run-security-maintenance`). These methods provide platform evidence to those owners.
 - **Service catalogue.** `aws-platform` names the services a workload decision touches; it does not reproduce AWS documentation, current quotas, regional availability or prices. Verify those at use time.
 - **Local decision authority.** The acquired AKS skill is Microsoft-authored guidance at a pinned commit. It does not replace the local method, the current AKS documentation or the actual cluster and subscription. The six `azure-aks-*.md` step guides are packaged beside `SKILL.md`. The sibling AKS skills the router defers to (`aks-gpu-inference`, `aks-troubleshooting`, `aks-cluster-setup`) are not packaged; use only steps supported by the packaged guides and current Azure documentation.
 - **Application behavior.** Application configuration, service behavior and data contracts belong to their own methods. Infrastructure delivery does not absorb them.

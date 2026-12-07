@@ -1,6 +1,10 @@
 ---
 name: build-strategic-roadmap
-description: 'Turn an accepted strategy into a bounded operating period: observable outcomes, strategic initiatives, OKRs, capacity, dependencies, cadence and decision rights. Use after the strategy is accepted; stop before the product roadmap, PRD, feature sequencing or delivery commitments.'
+description: >-
+  Strategy activity that turns an accepted strategy into a bounded operating period:
+  observable outcomes, strategic initiatives, OKRs, capacity, dependencies, cadence and
+  decision rights. Applies when an accepted strategy needs objectives, initiative priorities,
+  OKRs or a plan for the next period.
 user-invocable: true
 metadata:
   kind: activity
@@ -44,4 +48,10 @@ Frame the period, the decision owner and the outcomes the strategy requires next
 
 ## Stop and hand off
 
-Stop at the strategic roadmap. It is a pre-SDLC strategy record: the strategy pack owns its craft and the record it produces. Do not produce a product roadmap, PRD, feature sequence, release plan or delivery commitment. Product direction turns this direction into those artifacts at the start of the SDLC. Hand evidence gaps to [test-assumptions](../test-assumptions/SKILL.md), channel and commercial capacity requirements to [plan-go-to-market](../plan-go-to-market/SKILL.md), and the period-end verdict to [review-strategy](../review-strategy/SKILL.md).
+Stop at the strategic roadmap. It is a pre-SDLC strategy record: the strategy pack owns its craft and the record it produces. Do not produce a product roadmap, PRD, feature sequence, release plan or delivery commitment. Product direction turns this direction into those artifacts at the start of the SDLC. Hand evidence gaps to [validate-idea](../validate-idea/SKILL.md) in experiment mode, channel and commercial capacity requirements to [plan-go-to-market](../plan-go-to-market/SKILL.md), and the period-end verdict to [review-strategy](../review-strategy/SKILL.md).
+
+## Composition
+
+- **Business and product.** For turning the business outcomes and constraints into product scope, a product roadmap or a PRD, use installed product management expertise when it is available.
+
+Without installed expertise, use project evidence and primary sources, and keep the activity's outcome, acceptance and stopping point.

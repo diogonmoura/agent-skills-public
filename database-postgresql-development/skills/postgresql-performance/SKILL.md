@@ -1,8 +1,9 @@
 ---
 name: postgresql-performance
-description: Diagnose and improve PostgreSQL query, locking, connection and maintenance
-  performance using representative workload evidence. Use for slow queries, pool pressure,
-  plan regressions and resource bottlenecks.
+description: >-
+  Method for PostgreSQL performance: query plans, locking, connections and maintenance,
+  diagnosed from representative workload evidence. Applies when Postgres queries are slow,
+  plans regress, connection pools run out, or vacuum and bloat become a concern.
 license: MIT
 metadata:
   kind: method

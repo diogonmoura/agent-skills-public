@@ -2,7 +2,7 @@
 
 The `visualization` plugin turns an explanation into a self-contained artifact: a static architecture diagram, a single-file presentation or an explorable system-flow model. It owns the artifact's narrative, rendering and inspection, not the truth of the architecture it depicts.
 
-Evidence about the current system stays with system documentation and the project's records. A diagram can be accurate only to the evidence supplied; a valid file cannot establish that a proposed system exists.
+Evidence about the current system stays with the software design description and the project's records. A diagram can be accurate only to the evidence supplied; a valid file cannot establish that a proposed system exists.
 
 ## Purpose
 
@@ -24,7 +24,7 @@ Each skill separates **meaning** from **layout** and **rendering**. A diagram's 
 | --- | --- | --- | --- | --- |
 | [architecture-diagramming](skills/architecture-diagramming/SKILL.md) | activity | View selection, element and relationship meaning, notation continuity, responsive HTML construction and render inspection | A delivered diagram with evidence scope, assumptions and checks | Current-system discovery, architecture truth or application change |
 | [presentation-building](skills/presentation-building/SKILL.md) | activity | Audience and message, argument structure, slide contribution, visual direction, portable construction and slide inspection | A delivered deck with actual checks and remaining gaps | Copy craft for a document, research or approval of the proposal |
-| [system-flow-explorer](skills/system-flow-explorer/SKILL.md) | activity | Scenario model, actors, ownership, messages, depth and view separation, JSON schema, rendering and structural validation | A validated model and rendered explorer with cited evidence | Evidence inventory, topology certification or application scaffolding |
+| [system-flow-explorer](skills/system-flow-explorer/SKILL.md) | workflow | Scenario model, actors, ownership, messages, depth and view separation, JSON schema, rendering and structural validation | A validated model and rendered explorer with cited evidence | Evidence inventory, topology certification or application scaffolding |
 
 ## How it materialized
 

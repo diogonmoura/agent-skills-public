@@ -1,8 +1,10 @@
 ---
 name: python-automation-engineering
-description: Design, implement, review and maintain useful Python operational automations
-  and reporting tools with ergonomic CLIs, typed boundaries, reproducible projects,
-  complete API collection, resumable mutations and verified outcomes.
+description: >-
+  Method for Python automation engineering: operational automations and reporting tools with
+  ergonomic CLIs, typed boundaries, reproducible projects, complete API collection, resumable
+  mutations and verified outcomes. Applies when someone needs a Python script or tool to
+  automate an operational task, collect data from an API or apply changes in bulk.
 metadata:
   kind: method
   domain: backend

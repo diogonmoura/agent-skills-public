@@ -1,10 +1,12 @@
 ---
 name: infra-jvm-optimization
-description: Measure and improve application/infrastructure resource efficiency, JVM
-  memory and GC, startup/shutdown, autoscaling, scheduling and resilience during setup,
-  feature changes or recurring optimization reviews.
+description: >-
+  Method for JVM resource optimization: resource efficiency, JVM memory and garbage
+  collection, startup and shutdown, autoscaling, scheduling and resilience, measured before
+  and after. Applies when a JVM service is set up, changes its resource profile, runs out of
+  memory, scales poorly or is due for an optimization review.
 metadata:
-  kind: activity
+  kind: method
   domain: platform
   phase: cross-phase
   scope: stack-specific
@@ -15,11 +17,11 @@ metadata:
 
 # Infrastructure and JVM optimization
 
-Optimize the JVM, application concurrency and hosting resources as one system, and stop at a measured change or a documented reason to keep the current configuration. Establish where the workload spends time and memory, then form a hypothesis about the limiting resource. A heap setting can change collection behavior without bounding the process's total memory. A replica increase can move pressure to a shared database. Examine the outcome at the user and dependency level as well as the tuned component.
+Establish how the JVM, application concurrency and hosting resources behave as one system, and return the measured options and their evidence to the activity that composes this method. That activity owns the change and the stopping point. Establish where the workload spends time and memory, then form a hypothesis about the limiting resource. A heap setting can change collection behavior without bounding the process's total memory. A replica increase can move pressure to a shared database. Examine the outcome at the user and dependency level as well as the tuned component.
 
 Choose a small experiment that can distinguish the hypothesis from other causes and compare it with the baseline under representative conditions. Optimize cost or throughput subject to user outcomes and stability. A smaller pod or lower heap chart alone is not proof of improvement.
 
-Use JVM flags and ergonomics only for a Java/JVM workload. For Python, Node.js or another runtime, use capacity and demand-modeling expertise and that runtime's current guidance. Do not introduce Java or Kubernetes to use this skill.
+Use JVM flags and ergonomics only for a Java/JVM workload. For Python, Node.js or another runtime, use the connections under [Composition](#composition) and that runtime's current primary documentation. Do not introduce Java or Kubernetes to use this skill.
 
 ## Modes and evidence
 
@@ -51,4 +53,12 @@ Discover runtime/JDK version, architecture/libc, container launch flags, applica
 
 ## Completion evidence
 
-Deliver effective configuration matrix, bottleneck evidence, resource budget, experiment changes, representative measurements, rollout status and residual risks. If benchmarks/live access are missing, call the result a configuration proposal, not a verified optimization. Coordinate telemetry with observability expertise and user-outcome requirements with reliability expertise as needed.
+Return the effective configuration matrix, bottleneck evidence, resource budget, experiment changes, representative measurements, rollout status and residual risks. If benchmarks/live access are missing, call the result a configuration proposal, not a verified optimization. Coordinate telemetry and user-outcome requirements through the connections under [Composition](#composition) as needed.
+
+## Composition
+
+- **Stack.** For a non-JVM runtime's tuning, use installed stack expertise when it is available.
+- **Discipline.** For capacity and demand modeling, use installed capacity expertise when it is available.
+- **Operations platform.** For telemetry and reliability objectives, use installed observability and reliability expertise when it is available.
+
+Without installed expertise, use project evidence and primary sources, and keep the calling activity's outcome, acceptance and stopping point.

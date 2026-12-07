@@ -1,6 +1,10 @@
 ---
 name: raise-capital
-description: 'Prepare a fundraise around a specific milestone: readiness, round size from the cash model, instrument trade-offs, investor pipeline, data room and runway. Use when deciding whether and how much to raise; do not give legal or tax advice or contact investors without authorization.'
+description: >-
+  Strategy activity that prepares a fundraise around a specific milestone: readiness, round
+  size from the cash model, instrument trade-offs, investor pipeline, data room and runway.
+  Applies when the conversation turns to raising money, round size, investors, dilution or
+  whether to fund growth externally.
 user-invocable: true
 metadata:
   kind: activity
@@ -45,3 +49,9 @@ Frame the decision: whether to raise now, how much, from whom, for which milesto
 ## Stop and hand off
 
 Stop at the capital plan and readiness decision. Do not provide legal, tax or securities advice, promise a valuation, or contact investors without explicit authorization. Hand the underlying model to [model-finances](../model-finances/SKILL.md), a strategy change to [set-strategy](../set-strategy/SKILL.md), and capital-driven scope choices to [build-strategic-roadmap](../build-strategic-roadmap/SKILL.md).
+
+## Composition
+
+- **Communication.** For the pitch narrative, investor deck and data room documents, use installed documentation and presentation expertise when it is available.
+
+Without installed expertise, use project evidence and primary sources, and keep the activity's outcome, acceptance and stopping point.

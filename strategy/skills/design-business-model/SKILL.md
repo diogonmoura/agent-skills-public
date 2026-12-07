@@ -1,6 +1,10 @@
 ---
 name: design-business-model
-description: 'Decide how the business captures value: who pays, for what outcome, on what metric, at what packaging, with what unit economics and what makes the position durable. Use for business model, pricing, packaging and monetization questions; stop before the full financial plan or launch.'
+description: >-
+  Strategy activity that decides how the business captures value: who pays, for what outcome,
+  on what metric and packaging, with what unit economics and what makes the position durable.
+  Applies when the conversation turns to pricing, packaging, monetization, margins, the
+  revenue model or whether the economics work.
 user-invocable: true
 metadata:
   kind: activity
@@ -44,4 +48,4 @@ Frame the decision: which business model, pricing metric and packaging should th
 
 ## Stop and hand off
 
-Stop at the model and its economics. Do not build the full multi-year financial model, launch the motion or change live prices. Hand the driver-based model and runway to [model-finances](../model-finances/SKILL.md), reach and launch to [plan-go-to-market](../plan-go-to-market/SKILL.md), willingness-to-pay tests to [test-assumptions](../test-assumptions/SKILL.md), and the integrated choice to [set-strategy](../set-strategy/SKILL.md).
+Stop at the model and its economics. Do not build the full multi-year financial model, launch the motion or change live prices. Hand the driver-based model and runway to [model-finances](../model-finances/SKILL.md), reach and launch to [plan-go-to-market](../plan-go-to-market/SKILL.md), willingness-to-pay tests to [validate-idea](../validate-idea/SKILL.md) in experiment mode, and the integrated choice to [set-strategy](../set-strategy/SKILL.md).

@@ -1,6 +1,10 @@
 ---
 name: review-strategy
-description: Re-test an existing strategy against new evidence and decide continue, narrow, park, pivot or kill. Use for scheduled strategy reviews, fired tripwires and red-team challenges; produce a recorded verdict, not a status meeting.
+description: >-
+  Strategy activity that re-tests an existing strategy against new evidence and records a
+  continue, narrow, park, pivot or kill verdict. Applies at a scheduled strategy review, when
+  a tripwire fires, when results diverge from the plan, or when someone asks whether the
+  strategy still holds or wants it challenged.
 user-invocable: true
 metadata:
   kind: activity
@@ -44,4 +48,10 @@ Set the review's scope and decision owner: a scheduled quarterly review, a fired
 
 ## Stop and hand off
 
-Stop at the recorded verdict. Do not turn the review into task replanning or a new strategy document. Hand a changed thesis to [set-strategy](../set-strategy/SKILL.md), new evidence needs to [test-assumptions](../test-assumptions/SKILL.md), model and pricing implications to [design-business-model](../design-business-model/SKILL.md) and [model-finances](../model-finances/SKILL.md), commercial execution to [plan-go-to-market](../plan-go-to-market/SKILL.md), and the next period's commitments to [build-strategic-roadmap](../build-strategic-roadmap/SKILL.md).
+Stop at the recorded verdict. Do not turn the review into task replanning or a new strategy document. Hand a changed thesis to [set-strategy](../set-strategy/SKILL.md), new evidence needs to [validate-idea](../validate-idea/SKILL.md) in experiment mode, model and pricing implications to [design-business-model](../design-business-model/SKILL.md) and [model-finances](../model-finances/SKILL.md), commercial execution to [plan-go-to-market](../plan-go-to-market/SKILL.md), and the next period's commitments to [build-strategic-roadmap](../build-strategic-roadmap/SKILL.md).
+
+## Composition
+
+- **Business and product.** For product outcomes, usage and feedback evidence since the last review, use installed product management and feedback analysis expertise when it is available.
+
+Without installed expertise, use project evidence and primary sources, and keep the activity's outcome, acceptance and stopping point.

@@ -1,8 +1,10 @@
 ---
 name: go-conventions
-description: Build, extend or review Go services, libraries and command-line applications.
-  Use for modules, package/API boundaries, errors, cancellation, runtime lifecycle
-  and meaningful Go verification without requiring a framework.
+description: >-
+  Method for Go implementation: services, libraries and command-line applications, covering
+  modules, package and API boundaries, errors, cancellation, runtime lifecycle and
+  verification without requiring a framework. Applies when Go code is written, extended or
+  reviewed.
 license: MIT
 metadata:
   kind: method

@@ -1,27 +1,35 @@
 ---
 name: ai-evaluation
-description: Plan, run and report a program-level AI evaluation for a change, release or product claim. Use for acceptance criteria, dataset and slice governance, grader choice and calibration, baselines, experiments, CI gates, production sampling, regression and red-team coverage, and the evidence behind a go/no-go recommendation.
+description: >-
+  Method for AI evaluation programs: claims, acceptance, datasets and slices, graders,
+  baselines, gates, production sampling, regression and red-teaming, and what the results
+  allow. Applies when a model, RAG pipeline or agent needs evaluation evidence for testing,
+  design or release, or the discussion turns to eval suites, quality gates or regressions in
+  AI output.
 user-invocable: true
 metadata:
-  kind: activity
+  kind: method
   domain: ai
   phase: cross-phase
   scope: generic
   invocation: both
 ---
 
-# Evaluate AI behavior as a program
+# AI evaluation mechanics
 
-Evaluate AI behavior as a program when a decision needs evidence across several cases, changes or operating conditions, rather than one bounded check. Own the evaluation program through the recorded result and its limits. The evaluation method, runner and deployment keep their owners.
+Use this method when a claim needs evidence across several cases, changes or operating conditions rather than one bounded check. It supplies the program mechanics; the activity that composes it owns the decision, output and stopping point.
 
-The program covers the decision and claim, acceptance, dataset and slice governance, graders, baseline and experiment, gates, production sampling, reporting and authority. It composes [AI testing](../ai-testing/SKILL.md) for what to evaluate and what the evidence means, installed evaluation-framework guidance for the selected implementation, application verification guidance when installed, installed observability guidance for execution signals, and the project's delivery authority. This skill does not own the evaluation method, the selected runner or the deployment.
+The mechanics cover the claim, acceptance, dataset and slice governance, graders, baseline and experiment, gates, production sampling, reporting and authority. It composes [AI testing](../ai-testing/SKILL.md) for what to evaluate and what the evidence means, and the connections under [Composition](#composition) for the selected implementation, application verification, execution signals and delivery. It does not own the evaluation method, the selected runner or the deployment.
 
-| Field | This activity |
+## Where it is used
+
+| Phase | What this method supplies |
 | --- | --- |
-| Intent | Support a named decision with evaluation evidence that is proportionate to its consequence. |
-| Output | An evaluation plan or result: claim, criteria, dataset/slices, graders, baseline, comparison, gate evidence and remaining limits. |
-| Stopping point | Evaluation plan/results and a decision recommendation. Not merge, deployment, publication or live mutation. |
-| Authority | Run evaluations only with authorized data, providers, credentials and budget. The decision owner accepts the result; the project's delivery authority owns delivery. |
+| Testing | The program behind acceptance or completion evidence for AI behavior |
+| Design | A comparable baseline and experiment for a model, prompt or architecture choice |
+| Release | The evidence and limits behind a readiness claim |
+
+Read [AI testing](../ai-testing/SKILL.md) for the method that decides what to evaluate and what each evidence level proves. This method owns the program mechanics; the activity keeps the decision and stopping point.
 
 ## Frame the decision and claim
 
@@ -122,25 +130,29 @@ Use the existing ECR verification and release section, or the project's verifica
 
 A completed evaluation supports a decision. It does not authorize merge, deployment, publication or live mutation. State a recommendation as go, conditional or no-go with its evidence, then hand the delivery decision to the established delivery authority, within the established authority.
 
-## Composition
+## Boundaries
 
 | Need | Use |
 | --- | --- |
-| What to evaluate, case and grader design, evidence boundaries | [`ai-testing`](../ai-testing/SKILL.md) |
+| What to evaluate, case and grader design, evidence boundaries | [AI testing](../ai-testing/SKILL.md) |
 | Program mechanics: dataset versions, slices, variance, denominators, gates, evidence levels | [Evaluation program](../ai-testing/references/evaluation-program.md) |
-| Selected Python/DeepEval implementation | Installed guidance for the chosen evaluation framework |
-| Application, contract, persistence and journey verification | Verification guidance for the affected surfaces |
-| Traces, signals and execution diagnosis | Installed observability guidance; project telemetry tooling |
-| Delivery readiness, promotion and recovery | Installed delivery and release guidance |
-| Evidence record and artifact homes | The project's ECR/verification record and artifact conventions |
+| Evidence record and artifact homes | The project's ECR or verification record and artifact conventions |
 
-Stop when the plan or result and its limits are reported. If the request continues into deployment, merge or external publication, treat that as a separate authorized activity rather than extending this one.
+Return the plan or result and its limits to the activity that composed it. Deployment, merge and external publication remain separate authorized actions.
 
 ## Sources and fit
 
-This activity is original guidance informed by:
+This method is original guidance informed by:
 
 - OpenAI, [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices): eval-driven development, task-specific data, human calibration, continuous evaluation and common anti-patterns.
 - Anthropic, [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents): capability and regression suites, balanced cases, grader design, transcript review, saturation and environment isolation.
 
 Those sources supply general evaluation practice. They do not define this repository's artifact model, acceptance authority or delivery process, and no text is copied.
+
+## Composition
+
+- **Stack.** For the selected evaluation framework's implementation and runner, use installed stack expertise when it is available.
+- **Discipline.** For application, contract, persistence and journey verification, use installed verification expertise when it is available.
+- **Operations platform.** For traces and execution signals, and for delivery readiness, promotion and recovery, use installed observability and release expertise when it is available.
+
+Without installed expertise, use project evidence and primary sources, and keep the calling activity's outcome, acceptance and stopping point.
